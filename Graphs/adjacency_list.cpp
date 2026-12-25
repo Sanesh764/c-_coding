@@ -62,15 +62,12 @@ void display(vector<list<int>>&graph){
 }
 int main() {
     int v;//no of vertex;
-    cout<<"enter no of vertex :";
     cin>>v;
-    vector<list<int>>graph(v);
+    vector<list<int>>graph(v+1);
     int e;
-    cout<<"enter no of edges :";
     cin>>e;
     while(e--){
         int s,d;//source,destination
-        cout<<"enter source and destination :";
         cin>>s>>d;
         add_edge(graph,s,d,true);
     }

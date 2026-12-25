@@ -10,8 +10,7 @@ class Solution {
 public:
     int minKnightMoves(int x, int y) {
         x = abs(x); y = abs(y);
-        vector<vector<int>> directions{{2, 1}, {1, 2}, {-1, 2}, {-2, 1},
-                                       {-2, -1}, {-1, -2}, {1, -2}, {2, -1}};
+        vector<vector<int>> directions{{2, 1}, {1, 2}, {-1, 2}, {-2, 1},{-2, -1}, {-1, -2}, {1, -2}, {2, -1}};
         queue<pair<int, int>> qu;
         set<pair<int, int>> visited;
         qu.push({0, 0});
